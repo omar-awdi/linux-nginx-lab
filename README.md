@@ -51,3 +51,14 @@ Build practical infrastructure and troubleshooting skills as part of my journey 
 
 This project uses Git branches to manage changes safely before merging them into main.
 
+
+## Troubleshooting Checklist
+
+1. Check the service status.
+2. Check the configuration.
+3. Check the process.
+4. Check the listening port.
+5. Check the application locally.
+6. Check the firewall.
+7. Check DNS and network connectivity.
+8. Check the logs.
