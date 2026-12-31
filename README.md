@@ -47,3 +47,7 @@ journalctl -u nginx
 Goal
 
 Build practical infrastructure and troubleshooting skills as part of my journey toward Cloud Infrastructure, DevOps/SRE, and AI Infrastructure.
+## Git Workflow
+
+This project uses Git branches to manage changes safely before merging them into main.
+
